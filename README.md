@@ -9,7 +9,7 @@ quietly break websites:
 - **Is DMARC set up?** (policy reported)
 
 ```sh
-npx zonewatch example.com
+npx github:kimoribot/zonewatch-cli example.com
 ```
 
 ```
@@ -27,15 +27,15 @@ Continuous monitoring + bulk checks (free report, no account): https://zonewatch
 ## Usage
 
 ```sh
-npx zonewatch example.com                    # one domain
-npx zonewatch a.com b.com c.com             # up to 10 at once
-npx zonewatch --json example.com            # machine-readable output
-npx zonewatch --mx example.com              # also check MX records
-npx zonewatch --warn-days 60 example.com    # warn earlier (default 30)
-npx zonewatch --fail-days 14 example.com    # fail earlier (default 7)
+npx github:kimoribot/zonewatch-cli example.com                    # one domain
+npx github:kimoribot/zonewatch-cli a.com b.com c.com             # up to 10 at once
+npx github:kimoribot/zonewatch-cli --json example.com            # machine-readable output
+npx github:kimoribot/zonewatch-cli --mx example.com              # also check MX records
+npx github:kimoribot/zonewatch-cli --warn-days 60 example.com    # warn earlier (default 30)
+npx github:kimoribot/zonewatch-cli --fail-days 14 example.com    # fail earlier (default 7)
 ```
 
-Install it globally if you like: `npm install -g zonewatch`.
+Install it globally if you like: `npm install -g github:kimoribot/zonewatch-cli`.
 
 **Exit codes:** `0` all fine, `1` something expired or expires within `--fail-days`
 (useful in scripts and CI), `2` bad input.

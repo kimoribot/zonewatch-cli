@@ -1,0 +1,11 @@
+{
+  "objectClassName": "domain",
+  "handle": "NOEXPIRY-ORG",
+  "ldhName": "noexpiry.org",
+  "status": ["active"],
+  "events": [
+    { "eventAction": "registration", "eventDate": "2014-03-02T10:11:12Z" },
+    { "eventAction": "last changed", "eventDate": "2026-06-01T00:00:00Z" }
+  ],
+  "rdapConformance": ["rdap_level_0"]
+}

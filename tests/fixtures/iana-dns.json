@@ -1,0 +1,23 @@
+{
+  "description": "Trimmed copy of the IANA RDAP bootstrap file for DNS (https://data.iana.org/rdap/dns.json), for offline tests.",
+  "publication": "2026-11-20T18:00:01Z",
+  "services": [
+    [
+      ["com"],
+      ["https://rdap.verisign.com/com/v1/"]
+    ],
+    [
+      ["net"],
+      ["https://rdap.verisign.com/net/v1/"]
+    ],
+    [
+      ["org"],
+      ["https://rdap.publicinterestregistry.org/rdap/"]
+    ],
+    [
+      ["dev", "app"],
+      ["https://pubapi.registry.google/rdap/"]
+    ]
+  ],
+  "version": "1.0"
+}

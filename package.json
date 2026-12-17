@@ -1,0 +1,43 @@
+{
+  "name": "zonewatch",
+  "version": "1.0.0",
+  "description": "Domain report card in your terminal: registration expiry (RDAP), TLS certificate, SPF and DMARC in one command.",
+  "license": "MIT",
+  "bin": {
+    "zonewatch": "bin/zonewatch.js"
+  },
+  "main": "src/cli.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "domain",
+    "domain-expiry",
+    "rdap",
+    "whois",
+    "ssl",
+    "tls-certificate",
+    "spf",
+    "dmarc",
+    "dns",
+    "monitoring",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kimoribot/zonewatch-cli.git"
+  },
+  "author": "Symlink",
+  "publishConfig": {
+    "access": "public"
+  }
+}

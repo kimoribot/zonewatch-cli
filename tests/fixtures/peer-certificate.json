@@ -1,0 +1,9 @@
+{
+  "subject": { "CN": "healthy.com" },
+  "issuer": { "C": "US", "O": "Let's Encrypt", "CN": "R11" },
+  "subjectaltname": "DNS:healthy.com, DNS:www.healthy.com",
+  "valid_from": "Nov 10 08:15:42 2026 GMT",
+  "valid_to": "Feb  8 08:15:41 2027 GMT",
+  "serialNumber": "04A1B2C3D4E5F60718293A4B5C6D7E8F9012",
+  "fingerprint256": "3A:1F:00:9C:42:7D:5E:61:88:AB:CD:EF:01:23:45:67:89:AB:CD:EF:01:23:45:67:89:AB:CD:EF:01:23:45:67"
+}
